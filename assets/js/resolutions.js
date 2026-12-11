@@ -1,4 +1,4 @@
-/* Better Solano - Resolution Table JavaScript */
+/* Better Bulan - Resolution Table JavaScript */
 
 /**
  * Fetches resolution data from the JSON file

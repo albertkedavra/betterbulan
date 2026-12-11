@@ -1,52 +1,52 @@
 {
   "mayor": {
-    "name": "Hon. Philip A. Dacayo",
+    "name": "Hon. Romeo A. Gordola",
     "title": "Municipal Mayor",
     "image": "assets/images/officials/mayor.jpg"
   },
   "vice_mayor": {
-    "name": "Hon. Eduardo D. Tiongson",
+    "name": "Hon. Chezka Mae B. Robles",
     "title": "Municipal Vice Mayor",
     "image": "assets/images/officials/vice-mayor.jpg"
   },
   "councilors": [
     {
-      "name": "Hon. Councilor One",
+      "name": "Hon. Danny A. Corsiga",
       "title": "SB Member",
       "image": "assets/images/officials/sb1.jpg"
     },
     {
-      "name": "Hon. Councilor Two",
+      "name": "Hon. Guillermo C. De Castro, Jr.",
       "title": "SB Member",
       "image": "assets/images/officials/sb2.jpg"
     },
     {
-      "name": "Hon. Councilor Three",
+      "name": "Hon. Renz Aler G. Guelas",
       "title": "SB Member",
       "image": "assets/images/officials/sb3.jpg"
     },
     {
-      "name": "Hon. Councilor Four",
+      "name": "Hon. John Ranier C. Gordola",
       "title": "SB Member",
       "image": "assets/images/officials/sb4.jpg"
     },
     {
-      "name": "Hon. Councilor Five",
+      "name": "Hon. Joefrey O. Azur",
       "title": "SB Member",
       "image": "assets/images/officials/sb5.jpg"
     },
     {
-      "name": "Hon. Councilor Six",
+      "name": "Hon. Vincent T. Hao",
       "title": "SB Member",
       "image": "assets/images/officials/sb6.jpg"
     },
     {
-      "name": "Hon. Councilor Seven",
+      "name": "Hon. Leonita G. Guelas",
       "title": "SB Member",
       "image": "assets/images/officials/sb7.jpg"
     },
     {
-      "name": "Hon. Councilor Eight",
+      "name": "Hon. Recto G. Valeriano",
       "title": "SB Member",
       "image": "assets/images/officials/sb8.jpg"
     }

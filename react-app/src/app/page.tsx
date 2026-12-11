@@ -74,7 +74,7 @@ export default function HomePage() {
               <p className="appointment-cta-subtitle">{t('appointment-cta-subtitle')}</p>
               <div className="appointment-cta-actions">
                 <a
-                  href="https://solanomayorsoffice-oasys.com/user/auth/login.php"
+                  href="https://bulanmayorsoffice-oasys.com/user/auth/login.php"
                   className="appointment-cta-btn appointment-cta-btn--primary"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -83,7 +83,7 @@ export default function HomePage() {
                   {t('appointment-schedule-btn')}
                 </a>
                 <a
-                  href="https://solanomayorsoffice-oasys.com/user/auth/register.php"
+                  href="https://bulanmayorsoffice-oasys.com/user/auth/register.php"
                   className="appointment-cta-btn appointment-cta-btn--outline"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -235,7 +235,7 @@ export default function HomePage() {
                 <div
                   className="weather-widget"
                   role="region"
-                  aria-label="Current weather in Solano"
+                  aria-label="Current weather in Bulan"
                 >
                   <div className="weather-current">
                     <div className="weather-current-icon">
@@ -267,19 +267,19 @@ export default function HomePage() {
                 <div
                   id="map-container"
                   role="application"
-                  aria-label="Interactive map of Solano, Nueva Vizcaya"
+                  aria-label="Interactive map of Bulan, Sorsogon"
                   data-map-loaded="iframe"
                 >
                   <iframe
                     src="https://www.openstreetmap.org/export/embed.html?bbox=121.1633%2C16.5017%2C121.2033%2C16.5317&layer=mapnik&marker=16.5167%2C121.1833"
                     className="map-iframe"
-                    title="Map of Solano, Nueva Vizcaya"
-                    aria-label="OpenStreetMap showing Solano Municipal Hall, Nueva Vizcaya"
+                    title="Map of Bulan, Sorsogon"
+                    aria-label="OpenStreetMap showing Bulan Municipal Hall, Sorsogon"
                     loading="lazy"
                   ></iframe>
                 </div>
                 <p className="map-attribution">
-                  <i className="bi bi-geo-alt" aria-hidden="true"></i> Solano Municipal Hall, Nueva
+                  <i className="bi bi-geo-alt" aria-hidden="true"></i> Bulan Municipal Hall, Nueva
                   Vizcaya 3708
                 </p>
               </div>
@@ -288,7 +288,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Brief History of Solano */}
+      {/* Brief History of Bulan */}
       <section className="section history-section">
         <div className="container">
           <div className="home-stats-v2-header">
@@ -636,25 +636,25 @@ export default function HomePage() {
           <div className="home-leadership-grid">
             <div className="home-leader-card">
               <div className="home-leader-badge">{t('title-mayor')}</div>
-              <h3>Hon. Philip A. Dacayo</h3>
+              <h3>Hon. Romeo A. Gordola</h3>
               <div className="home-leader-contacts">
-                <a href="mailto:mayor@solano.gov.ph">
-                  <i className="bi bi-envelope"></i> mayor@solano.gov.ph
+                <a href="mailto:mayor@bulan.gov.ph">
+                  <i className="bi bi-envelope"></i> mayor@bulan.gov.ph
                 </a>
-                <a href="tel:0783265002">
-                  <i className="bi bi-telephone"></i> (078) 326-5002
+                <a href="tel:911">
+                  <i className="bi bi-telephone"></i>
                 </a>
               </div>
             </div>
             <div className="home-leader-card">
               <div className="home-leader-badge">{t('title-vice-mayor')}</div>
-              <h3>Hon. Eduardo D. Tiongson</h3>
+              <h3>Hon. Chezka Mae B. Robles</h3>
               <div className="home-leader-contacts">
-                <a href="mailto:vicemayor@solano.gov.ph">
-                  <i className="bi bi-envelope"></i> vicemayor@solano.gov.ph
+                <a href="mailto:vicemayor@bulan.gov.ph">
+                  <i className="bi bi-envelope"></i> vicemayor@bulan.gov.ph
                 </a>
-                <a href="tel:0783265003">
-                  <i className="bi bi-telephone"></i> (078) 326-5003
+                <a href="tel:911">
+                  <i className="bi bi-telephone"></i>
                 </a>
               </div>
             </div>
@@ -672,23 +672,23 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="home-contact-v2-grid">
-            <a href="tel:0788053581" className="home-contact-v2-card">
+            <a href="tel:911" className="home-contact-v2-card">
               <div className="home-contact-v2-icon">
                 <i className="bi bi-telephone-fill"></i>
               </div>
               <div className="home-contact-v2-content">
                 <h3>{t('contact-phone')}</h3>
-                <p className="home-contact-v2-value">(078) 805-3581</p>
+                <p className="home-contact-v2-value"></p>
                 <span className="home-contact-v2-note">{t('contact-hours')}</span>
               </div>
             </a>
-            <a href="mailto:lgusolanonv@gmail.com" className="home-contact-v2-card">
+            <a href="mailto:lgubulannv@gmail.com" className="home-contact-v2-card">
               <div className="home-contact-v2-icon">
                 <i className="bi bi-envelope-fill"></i>
               </div>
               <div className="home-contact-v2-content">
                 <h3>{t('contact-email')}</h3>
-                <p className="home-contact-v2-value">lgusolanonv@gmail.com</p>
+                <p className="home-contact-v2-value">lgubulannv@gmail.com</p>
                 <span className="home-contact-v2-note">{t('contact-response')}</span>
               </div>
             </a>
@@ -699,15 +699,15 @@ export default function HomePage() {
               <div className="home-contact-v2-content">
                 <h3>{t('contact-address')}</h3>
                 <p className="home-contact-v2-value">{t('contact-municipal-hall')}</p>
-                <span className="home-contact-v2-note">Solano, Nueva Vizcaya 3708</span>
+                <span className="home-contact-v2-note">Bulan, Sorsogon 3708</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Solano Quiz CTA */}
-      <section className="quiz-cta-section" aria-label="Solano Quiz">
+      {/* Bulan Quiz CTA */}
+      <section className="quiz-cta-section" aria-label="Bulan Quiz">
         <div className="container">
           <div className="quiz-cta-inner">
             <div className="quiz-cta-animation" aria-hidden="true">
@@ -724,7 +724,7 @@ export default function HomePage() {
               <p className="quiz-cta-subtitle">{t('quiz-subtitle')}</p>
               <p className="quiz-cta-description">{t('quiz-description')}</p>
               <a
-                href="https://quiz.bettersolano.org/"
+                href="https://quiz.betterbulan.org/"
                 className="quiz-cta-btn"
                 target="_blank"
                 rel="noopener noreferrer"
